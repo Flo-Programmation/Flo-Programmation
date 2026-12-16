@@ -115,8 +115,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Flo-Programmation&theme=github-compact&hide_border=true&area=true&radius=12" />
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Flo-Programmation&bg_color=f8fafc&color=475569&line=2563eb&point=1e3a8a&area_color=93c5fd&title_color=2563eb&hide_border=true&area=true&radius=12" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Flo-Programmation&theme=github-dark-blue&hide_border=true&border_radius=12&locale=fr" />
+    <img src="https://streak-stats.demolab.com?user=Flo-Programmation&background=F8FAFC&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&currStreakNum=0F172A&sideNums=0F172A&sideLabels=475569&dates=64748B&stroke=E2E8F0&hide_border=true&border_radius=12&locale=fr" />
   </picture>
 </p>
 
