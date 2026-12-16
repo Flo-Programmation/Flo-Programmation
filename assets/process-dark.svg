@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" font-family="'Segoe UI',Inter,Roboto,Helvetica,Arial,sans-serif">
+<defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+<style>.up{animation:u .7s ease-out both}.d2{animation-delay:.3s}.d3{animation-delay:.6s}.d4{animation-delay:.9s}@keyframes u{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.draw{stroke-dasharray:900;stroke-dashoffset:900;animation:dr 1.6s ease-out .2s forwards}@keyframes dr{to{stroke-dashoffset:0}}</style></defs>
+<rect x="150" y="50.5" width="900" height="3" rx="1.5" fill="url(#pg)" opacity=".55"/><g class="up d1">
+ <circle cx="150" cy="52" r="38" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+ <circle cx="150" cy="52" r="30" fill="#172554"/>
+ <g transform="translate(136,38) scale(1.1666666666666667)" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1" />
+</g>
+ <circle cx="178" cy="22" r="12" fill="url(#pg)"/><text x="178" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+ <text x="150" y="122" text-anchor="middle" font-size="19" font-weight="700" fill="#e6edf3">Échange</text>
+ <text x="150" y="148" text-anchor="middle" font-size="14.5" fill="#9da7b3">On parle de ton besoin</text>
+ <text x="150" y="168" text-anchor="middle" font-size="14.5" fill="#9da7b3">et de ton budget</text>
+</g><g class="up d2">
+ <circle cx="450" cy="52" r="38" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+ <circle cx="450" cy="52" r="30" fill="#172554"/>
+ <g transform="translate(436,38) scale(1.1666666666666667)" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v1a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2l0 -1" />
+  <path d="M4 15a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v3a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2l0 -3" />
+  <path d="M14 6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2l0 -12" />
+</g>
+ <circle cx="478" cy="22" r="12" fill="url(#pg)"/><text x="478" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+ <text x="450" y="122" text-anchor="middle" font-size="19" font-weight="700" fill="#e6edf3">Maquette</text>
+ <text x="450" y="148" text-anchor="middle" font-size="14.5" fill="#9da7b3">Tu vois le design</text>
+ <text x="450" y="168" text-anchor="middle" font-size="14.5" fill="#9da7b3">avant le code</text>
+</g><g class="up d3">
+ <circle cx="750" cy="52" r="38" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+ <circle cx="750" cy="52" r="30" fill="#172554"/>
+ <g transform="translate(736,38) scale(1.1666666666666667)" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M7 8l-4 4l4 4" />
+  <path d="M17 8l4 4l-4 4" />
+  <path d="M14 4l-4 16" />
+</g>
+ <circle cx="778" cy="22" r="12" fill="url(#pg)"/><text x="778" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+ <text x="750" y="122" text-anchor="middle" font-size="19" font-weight="700" fill="#e6edf3">Développement</text>
+ <text x="750" y="148" text-anchor="middle" font-size="14.5" fill="#9da7b3">Points réguliers,</text>
+ <text x="750" y="168" text-anchor="middle" font-size="14.5" fill="#9da7b3">tu suis l'avancée</text>
+</g><g class="up d4">
+ <circle cx="1050" cy="52" r="38" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+ <circle cx="1050" cy="52" r="30" fill="#172554"/>
+ <g transform="translate(1036,38) scale(1.1666666666666667)" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 13a8 8 0 0 1 7 7a6 6 0 0 0 3 -5a9 9 0 0 0 6 -8a3 3 0 0 0 -3 -3a9 9 0 0 0 -8 6a6 6 0 0 0 -5 3" />
+  <path d="M7 14a6 6 0 0 0 -3 6a6 6 0 0 0 6 -3" />
+  <path d="M14 9a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+</g>
+ <circle cx="1078" cy="22" r="12" fill="url(#pg)"/><text x="1078" y="27" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">4</text>
+ <text x="1050" y="122" text-anchor="middle" font-size="19" font-weight="700" fill="#e6edf3">Mise en ligne</text>
+ <text x="1050" y="148" text-anchor="middle" font-size="14.5" fill="#9da7b3">Hébergement, nom de</text>
+ <text x="1050" y="168" text-anchor="middle" font-size="14.5" fill="#9da7b3">domaine et suivi</text>
+</g></svg>
