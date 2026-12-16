@@ -22,27 +22,22 @@
 </g>
 <rect x=".5" y=".5" width="1199" height="359" rx="20" fill="none" stroke="#dbe3ee"/>
 <g class="up">
- <rect x="64" y="58" width="322" height="34" rx="17" fill="#dcfce7"/>
- <circle cx="86" cy="75" r="5" fill="#16a34a" class="pulse"/><circle cx="86" cy="75" r="5" fill="#16a34a"/>
- <text x="100" y="80.5" font-size="15" font-weight="600" fill="#16a34a">Disponible pour de nouveaux projets</text>
+ <rect x="64" y="58" width="372" height="40" rx="20" fill="#dcfce7"/>
+ <circle cx="88" cy="78" r="6" fill="#16a34a" class="pulse"/><circle cx="88" cy="78" r="6" fill="#16a34a"/>
+ <text x="104" y="84" font-size="18" font-weight="600" fill="#16a34a">Disponible pour de nouveaux projets</text>
 </g>
-<text class="up d1" x="62" y="152" font-size="56" font-weight="800" fill="#0f172a" letter-spacing="-1">Florian ALBUFFY</text>
-<text class="up d2" x="64" y="198" font-size="28" font-weight="700" fill="url(#pg)">Développeur web freelance</text>
-<text class="up d3" x="64" y="238" font-size="18" fill="#475569">Sites vitrines · Applications web · Outils de gestion</text>
-<g class="up d4" font-size="15" fill="#475569">
- <g transform="translate(64,272) scale(0.8333333333333334)" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<text class="up d1" x="62" y="158" font-size="60" font-weight="800" fill="#0f172a" letter-spacing="-1">Florian ALBUFFY</text>
+<text class="up d2" x="64" y="206" font-size="32" font-weight="700" fill="url(#pg)">Développeur web freelance</text>
+<text class="up d3" x="64" y="248" font-size="22" fill="#475569">Sites vitrines · Applications web · Outils de gestion</text>
+<g class="up d4" font-size="19" fill="#475569">
+ <g transform="translate(64,282) scale(1.0)" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
   <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
-</g><text x="92" y="288">La Réunion</text>
- <g transform="translate(200,272) scale(0.8333333333333334)" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+</g><text x="96" y="301">La Réunion</text>
+ <g transform="translate(228,282) scale(1.0)" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
   <path d="M22 9l-10 -4l-10 4l10 4l10 -4v6" />
   <path d="M6 10.6v5.4a6 3 0 0 0 12 0v-5.4" />
-</g><text x="228" y="288">BTS SIO option SLAM</text>
- <g transform="translate(400,272) scale(0.8333333333333334)" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-  <path d="M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
-  <path d="M5 17h-2v-6l2 -5h9l4 5h1a2 2 0 0 1 2 2v4h-2m-4 0h-6m-6 -6h15m-6 0v-5" />
-</g><text x="428" y="288">Gérant de Top Auto Clean</text>
+</g><text x="260" y="301">BTS SIO SLAM</text>
 </g>
 <g class="float">
  <g filter="url(#sh)">

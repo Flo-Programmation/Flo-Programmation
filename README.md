@@ -130,10 +130,6 @@
     <td align="center"><img src="icons/code.svg" width="22" alt="" /></td>
     <td>Projets <b>Symfony + Docker</b> sur serveur Linux</td>
   </tr>
-  <tr>
-    <td align="center"><img src="icons/car.svg" width="22" alt="" /></td>
-    <td>Développement de l'outil de gestion de mon entreprise <b>Top Auto Clean</b></td>
-  </tr>
 </table>
 
 <br>
