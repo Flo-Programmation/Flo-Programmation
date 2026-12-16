@@ -17,25 +17,25 @@
 
 <!-- ============ À PROPOS ============ -->
 <h2>
-  <img src="https://api.iconify.design/tabler:user-circle.svg?color=%232563eb" width="26" align="top" />
+  <img src="icons/user-circle.svg" width="26" align="top" />
   À propos
 </h2>
 
 <table>
   <tr>
-    <td width="40" align="center"><img src="https://api.iconify.design/tabler:school.svg?color=%232563eb" width="22" /></td>
+    <td width="40" align="center"><img src="icons/school.svg" width="22" /></td>
     <td>Étudiant en <b>BTS SIO option SLAM</b>, spécialisé en développement d'applications</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://api.iconify.design/tabler:briefcase.svg?color=%232563eb" width="22" /></td>
+    <td align="center"><img src="icons/briefcase.svg" width="22" /></td>
     <td>Développeur <b>freelance</b> : sites vitrines, applications web, outils de gestion</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://api.iconify.design/tabler:car.svg?color=%232563eb" width="22" /></td>
+    <td align="center"><img src="icons/car.svg" width="22" /></td>
     <td>Gérant de <b>TAC (Top Auto Clean)</b>, nettoyage auto mobile à Saint-André. Je connais les besoins d'un petit commerce de l'intérieur.</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://api.iconify.design/tabler:map-pin.svg?color=%232563eb" width="22" /></td>
+    <td align="center"><img src="icons/map-pin.svg" width="22" /></td>
     <td>Basé à <b>La Réunion</b>, je travaille aussi à distance</td>
   </tr>
 </table>
@@ -44,7 +44,7 @@
 
 <!-- ============ STACK ============ -->
 <h2>
-  <img src="https://api.iconify.design/tabler:code.svg?color=%232563eb" width="26" align="top" />
+  <img src="icons/code.svg" width="26" align="top" />
   Ma stack
 </h2>
 
@@ -58,7 +58,7 @@
 
 <!-- ============ PROJETS ============ -->
 <h2>
-  <img src="https://api.iconify.design/tabler:rocket.svg?color=%232563eb" width="26" align="top" />
+  <img src="icons/rocket.svg" width="26" align="top" />
   Projets
 </h2>
 
@@ -90,7 +90,7 @@
 </p>
 
 <p align="center">
-  <img src="https://api.iconify.design/tabler:lock.svg?color=%2364748b" width="16" align="center" />
+  <img src="icons/lock.svg" width="16" align="center" />
   <sub><b>Garage 97CAR</b> (privé) : application de gestion de garage, PHP · Symfony · MySQL · Docker</sub>
 </p>
 
@@ -98,7 +98,7 @@
 
 <!-- ============ STATS ============ -->
 <h2>
-  <img src="https://api.iconify.design/tabler:chart-bar.svg?color=%232563eb" width="26" align="top" />
+  <img src="icons/chart-bar.svg" width="26" align="top" />
   Activité
 </h2>
 
@@ -124,16 +124,15 @@
 
 <!-- ============ CONTACT ============ -->
 <h2>
-  <img src="https://api.iconify.design/tabler:mail.svg?color=%232563eb" width="26" align="top" />
+  <img src="icons/mail.svg" width="26" align="top" />
   Travaillons ensemble
 </h2>
 
 <p align="center">Un site ou une application pour ton activité ? Écris-moi, je réponds sous 24 h.</p>
 
 <p align="center">
-  <!-- Remplace TON_EMAIL et TON_PROFIL par tes vrais liens -->
-  <a href="mailto:TON_EMAIL"><img src="https://img.shields.io/badge/Email-2563eb?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/TON_PROFIL"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:florian.freelance.pro@gmail.com"><img src="https://img.shields.io/badge/Email-2563eb?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/florian-albuffy-433315250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/Flo-Programmation/florian-dev-portfolio"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
