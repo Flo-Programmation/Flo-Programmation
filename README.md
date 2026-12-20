@@ -44,16 +44,6 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Flo-Programmation/Vitrine-Auto"><img src="assets/projets/ferrari.webp" width="100%" alt="Site vitrine Ferrari" /></a>
-      <h3>Vitrine Auto</h3>
-      <p>Site vitrine automobile sur le thème Ferrari : galerie, fiche technique détaillée, modèles et coloris.</p>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-      <br><br>
-      <a href="https://github.com/Flo-Programmation/Vitrine-Auto"><img src="icons/brand-github.svg" width="16" align="center" alt="" /> Voir le code</a>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://flo-programmation.github.io/rituel-dashboard/"><img src="assets/projets/rituel.webp" width="100%" alt="Tableau de bord Rituel" /></a>
       <h3>Rituel</h3>
       <p>Tableau de bord d'habitudes en une page : activité du jour, série, minuteur, agenda de la semaine, flux RSS.</p>
@@ -65,22 +55,12 @@
       &nbsp;·&nbsp;
       <a href="https://github.com/Flo-Programmation/rituel-dashboard"><img src="icons/brand-github.svg" width="16" align="center" alt="" /> Voir le code</a>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
+    <td width="50%" valign="top">
       <a href="https://florian-dev-portfolio.vercel.app/pages/porsche.html"><img src="assets/projets/porsche.webp" width="100%" alt="Showcase Porsche" /></a>
       <h3>Showcase Porsche</h3>
       <p>Site vitrine en carrousel plein écran avec fiches techniques et rendu 3D.</p>
       <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
       <img src="https://img.shields.io/badge/HTML%20%2F%20CSS-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML et CSS" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-    </td>
-    <td valign="top">
-      <a href="https://github.com/Flo-Programmation/API-ToDoList"><img src="assets/projets/todolist.webp" width="100%" alt="API To-Do List" /></a>
-      <h3>API To-Do List</h3>
-      <p>API REST avec documentation Swagger et interface web, réalisée en stage à la CIREST.</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
     </td>
   </tr>
