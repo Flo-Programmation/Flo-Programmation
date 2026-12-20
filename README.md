@@ -24,6 +24,25 @@
 
 <table>
   <tr>
+    <td valign="top">
+      <a href="https://github.com/Flo-Programmation/SkillForge"><img src="assets/projets/skillforge.webp" width="100%" alt="Tableau de bord SkillForge" /></a>
+      <h3>SkillForge <sub>nouveau · open source</sub></h3>
+      <p>Tableau de bord pour pratiquer chaque jour sur ses plateformes d'apprentissage (cybersécurité, développement, SQL, algorithmique) : série de jours, statistiques, bilan de la semaine, paliers, mémos avec éditeur de texte et révision espacée. Un seul fichier HTML, sans compte, les données restent dans le navigateur.</p>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/LocalStorage-475569?style=flat-square" alt="LocalStorage" />
+      <img src="https://img.shields.io/badge/Licence-MIT-16a34a?style=flat-square" alt="Licence MIT" />
+      <br><br>
+      <a href="https://github.com/Flo-Programmation/SkillForge/releases/latest"><img src="icons/download.svg" width="16" align="center" alt="" /> Télécharger</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/Flo-Programmation/SkillForge"><img src="icons/brand-github.svg" width="16" align="center" alt="" /> Voir le code</a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Flo-Programmation/Vitrine-Auto"><img src="assets/projets/ferrari.webp" width="100%" alt="Site vitrine Ferrari" /></a>
       <h3>Vitrine Auto</h3>
@@ -129,6 +148,10 @@
   <tr>
     <td align="center"><img src="icons/code.svg" width="22" alt="" /></td>
     <td>Projets <b>Symfony + Docker</b> sur serveur Linux</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="icons/rocket.svg" width="22" alt="" /></td>
+    <td>Je fais évoluer <a href="https://github.com/Flo-Programmation/SkillForge"><b>SkillForge</b></a>, mon tableau de bord de progression open source</td>
   </tr>
 </table>
 
