@@ -25,8 +25,28 @@
 <table>
   <tr>
     <td valign="top">
+      <a href="https://app-news-tech.vercel.app"><img src="assets/projets/hop-actu.webp" width="100%" alt="Trois écrans de l'application Hop Actu : les thèmes, une actualité et son résumé" /></a>
+      <h3>Hop Actu <sub>nouveau · en phase de test</sub></h3>
+      <p>Application d'actualités à faire défiler, une news par écran, avec un résumé court et la source. Dix thèmes, choix de sa région sur une carte, articles gardés, lecture hors connexion. Elle s'ouvre sans compte et s'installe sur téléphone.</p>
+      <p><sub>J'ai défini l'idée, les fonctions et le design, puis testé et relié les services. Code écrit avec l'aide d'une IA, Claude. Photos : CC BY 2.0, auteurs crédités dans l'application.</sub></p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" alt="PWA" />
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      <br><br>
+      <a href="https://app-news-tech.vercel.app"><img src="icons/external-link.svg" width="16" align="center" alt="" /> Ouvrir l'application</a>
+      &nbsp;·&nbsp;
+      <a href="https://portfolio-florian-albuffy.vercel.app/projets/pages/hop-actu.html"><img src="icons/briefcase.svg" width="16" align="center" alt="" /> Lire la présentation</a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td valign="top">
       <a href="https://github.com/Flo-Programmation/SkillForge"><img src="assets/projets/skillforge.webp" width="100%" alt="Tableau de bord SkillForge" /></a>
-      <h3>SkillForge <sub>nouveau · open source</sub></h3>
+      <h3>SkillForge <sub>open source</sub></h3>
       <p>Tableau de bord pour pratiquer chaque jour sur ses plateformes d'apprentissage (cybersécurité, développement, SQL, algorithmique) : série de jours, statistiques, bilan de la semaine, paliers, mémos avec éditeur de texte et révision espacée. Un seul fichier HTML, sans compte, les données restent dans le navigateur.</p>
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
       <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
@@ -34,6 +54,8 @@
       <img src="https://img.shields.io/badge/LocalStorage-475569?style=flat-square" alt="LocalStorage" />
       <img src="https://img.shields.io/badge/Licence-MIT-16a34a?style=flat-square" alt="Licence MIT" />
       <br><br>
+      <a href="https://flo-programmation.github.io/SkillForge/"><img src="icons/external-link.svg" width="16" align="center" alt="" /> Essayer en ligne</a>
+      &nbsp;·&nbsp;
       <a href="https://github.com/Flo-Programmation/SkillForge/releases/latest"><img src="icons/download.svg" width="16" align="center" alt="" /> Télécharger</a>
       &nbsp;·&nbsp;
       <a href="https://github.com/Flo-Programmation/SkillForge"><img src="icons/brand-github.svg" width="16" align="center" alt="" /> Voir le code</a>
@@ -66,12 +88,12 @@
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://florian-dev-portfolio.vercel.app/pages/garage97car.html"><img src="assets/projets/garage97car.webp" width="100%" alt="Garage 97CAR" /></a>
-      <h3>Garage 97CAR <sub><img src="icons/lock.svg" width="14" alt="" /> privé</sub></h3>
-      <p>Application de gestion de garage déployée sur 2 machines virtuelles.</p>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+      <a href="https://portfolio-florian-albuffy.vercel.app/projets/pages/garage97car-symfony.html"><img src="assets/projets/garage97car-symfony.webp" width="100%" alt="Liste des factures de Garage 97CAR, données fictives" /></a>
+      <h3>Garage 97CAR <sub><img src="icons/lock.svg" width="14" alt="" /> projet scolaire</sub></h3>
+      <p>Gestion de garage : clients, véhicules, factures détaillées et accès par rôle. Première version en PHP natif, reprise avec Symfony et Docker.</p>
+      <img src="https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white" alt="Symfony" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
     </td>
     <td valign="top">
       <a href="https://florian-dev-portfolio.vercel.app/pages/mandela-eshop.html"><img src="assets/projets/eshop.webp" width="100%" alt="Mandela eShop" /></a>
@@ -108,7 +130,7 @@
   </tr>
   <tr>
     <td align="center"><b>Données</b></td>
-    <td><img src="https://skillicons.dev/icons?i=mysql&theme=light" alt="MySQL" /></td>
+    <td><img src="https://skillicons.dev/icons?i=mysql,postgres&theme=light" alt="MySQL, PostgreSQL" /></td>
   </tr>
   <tr>
     <td align="center"><b>Outils</b></td>
@@ -131,7 +153,7 @@
   </tr>
   <tr>
     <td align="center"><img src="icons/rocket.svg" width="22" alt="" /></td>
-    <td>Je fais évoluer <a href="https://github.com/Flo-Programmation/SkillForge"><b>SkillForge</b></a>, mon tableau de bord de progression open source</td>
+    <td>Je teste et j'améliore <a href="https://app-news-tech.vercel.app"><b>Hop Actu</b></a>, mon application d'actualités</td>
   </tr>
 </table>
 
