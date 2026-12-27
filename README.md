@@ -163,17 +163,6 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Flo-Programmation&show_icons=true&count_private=true&theme=github_dark&hide_border=true&border_radius=12&locale=fr" />
-    <img height="160" src="https://github-readme-stats.vercel.app/api?username=Flo-Programmation&show_icons=true&count_private=true&title_color=2563eb&icon_color=2563eb&text_color=475569&bg_color=f8fafc&hide_border=true&border_radius=12&locale=fr" alt="Statistiques GitHub" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Flo-Programmation&layout=compact&theme=github_dark&hide_border=true&border_radius=12&locale=fr" />
-    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Flo-Programmation&layout=compact&title_color=2563eb&text_color=475569&bg_color=f8fafc&hide_border=true&border_radius=12&locale=fr" alt="Langages les plus utilisés" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Flo-Programmation&theme=github-dark-blue&hide_border=true&border_radius=12&locale=fr" />
     <img src="https://streak-stats.demolab.com?user=Flo-Programmation&background=F8FAFC&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&currStreakNum=0F172A&sideNums=0F172A&sideLabels=475569&dates=64748B&stroke=E2E8F0&hide_border=true&border_radius=12&locale=fr" alt="Série de contributions" />
   </picture>
