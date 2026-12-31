@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://florian-dev-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio-florian-albuffy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/florian-albuffy-433315250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:florian.freelance.pro@gmail.com"><img src="https://img.shields.io/badge/Me%20contacter-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
